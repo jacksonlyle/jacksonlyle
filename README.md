@@ -1,6 +1,6 @@
 ## Jackson Lyle
 
-Astrophysics & Data Science double major at the University of Florida. I work on research computing, systems, and security.
+Astrophysics & Cyber Security double major at the University of Florida. I work on research computing, systems, and security.
 
 **Research** -- Funded work on computational models of active galactic nuclei (AGN): building response-function libraries with the TORMAC torus reverberation simulation code with UF's HiPerGator. I also maintain CCD/CMOS calibration and reduction pipelines for Rosemary Hill Observatory's remote observing program.
 
