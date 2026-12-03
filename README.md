@@ -14,6 +14,4 @@ Astrophysics & Data Science double major at the University of Florida. I work on
 
 **[gqhacks](https://github.com/jacksonlyle/gqhacks)** — Algorithmic trading model designed for the 2026 University of Florida Gator Quant Hacks hackathon.
 
-**[dotfiles](https://github.com/jacksonlyle/dotfiles)** — Arch + Hyprland rice.
-
 [jacksonlyle.dev](https://jacksonlyle.dev) · [LinkedIn](https://www.linkedin.com/in/jackson-lyle/)
